@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T15:12:07",
-  "count": 32,
+  "updated_at": "2026-12-30T15:15:04",
+  "count": 23,
   "failures": [],
   "jobs": [
     {
@@ -9,7 +9,7 @@
       "company": "LG",
       "title": "[LG CNS] MS Active Directory 아키텍트 모집 (경력)",
       "url": "https://careers.lg.com/apply/detail?id=1002549",
-      "posted_date": "2026-12-30T15:05:49",
+      "posted_date": "2026-12-30T15:15:04",
       "end_date": "2027-01-15T18:00:00"
     },
     {
@@ -18,7 +18,7 @@
       "company": "LG",
       "title": "[비즈테크아이] 경영관리실 기획,구매,재무 모집 (경력/신입)",
       "url": "https://careers.lg.com/apply/detail?id=1002493",
-      "posted_date": "2026-12-30T15:05:49",
+      "posted_date": "2026-12-30T15:15:04",
       "end_date": "2026-12-31T18:00:00"
     },
     {
@@ -139,24 +139,6 @@
       "end_date": "2027-03-22T23:59:59"
     },
     {
-      "id": "job_bab74741a7f1bbd6",
-      "source_id": "R262763",
-      "company": "SK",
-      "title": "[SK inc.(AX)] 반도체 영역 중심 제조 MIS(경영정보시스템)/SHE 영역 DT 프로젝트 전문가 영입",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262763",
-      "posted_date": "2026-12-18T00:00:00",
-      "end_date": "2027-01-28T23:59:59"
-    },
-    {
-      "id": "job_dcdfe777482ed4b6",
-      "source_id": "R262764",
-      "company": "SK",
-      "title": "[SK inc.(AX)] 반도체 영역 중심 제조 MIS(경영정보시스템)/ Legacy, AI Application 운영 전문가 영입",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262764",
-      "posted_date": "2026-12-18T00:00:00",
-      "end_date": "2027-01-28T23:59:59"
-    },
-    {
       "id": "job_c3e57fec34c01520",
       "source_id": "23722",
       "company": "삼성",
@@ -182,15 +164,6 @@
       "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005786",
       "posted_date": "2026-12-10T10:00:00",
       "end_date": "2026-12-30T17:00:00"
-    },
-    {
-      "id": "job_d6317013e0256b90",
-      "source_id": "R262045",
-      "company": "SK",
-      "title": "[SK signet] 영업관리/기획 담당",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262045",
-      "posted_date": "2026-12-10T00:00:00",
-      "end_date": "2027-01-29T23:59:59"
     },
     {
       "id": "job_54df06ebccb8a89c",
@@ -220,33 +193,6 @@
       "end_date": "2027-01-31T23:59:59"
     },
     {
-      "id": "job_a5c93084677168f9",
-      "source_id": "19937",
-      "company": "한화",
-      "title": "[한화오션(주)] [경영지원] 인사노무 관리(공인노무사) 경력사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19937",
-      "posted_date": "2026-10-07T00:00:00",
-      "end_date": "2026-12-31T23:59:00"
-    },
-    {
-      "id": "job_4ebdb11d62775c39",
-      "source_id": "19936",
-      "company": "한화",
-      "title": "[한화오션(주)] [경영지원] 인사행정 지원 사무직 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19936",
-      "posted_date": "2026-10-07T00:00:00",
-      "end_date": "2026-12-31T23:59:00"
-    },
-    {
-      "id": "job_af45a902ef9668c3",
-      "source_id": "19935",
-      "company": "한화",
-      "title": "[한화오션(주)] [경영지원] 노사관리/운영 경력사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19935",
-      "posted_date": "2026-08-28T00:00:00",
-      "end_date": "2026-12-31T23:59:00"
-    },
-    {
       "id": "job_17a7199343b629f8",
       "source_id": "2026-N2-294",
       "company": "현대차",
@@ -256,38 +202,11 @@
       "end_date": "2027-01-31T23:59:59"
     },
     {
-      "id": "job_0dae32d1635f56a3",
-      "source_id": "19956",
-      "company": "한화",
-      "title": "[한화오션(주)] [경영지원] 정보보호 경력사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19956",
-      "posted_date": "2026-01-01T00:00:00",
-      "end_date": "2026-12-31T23:59:00"
-    },
-    {
       "id": "job_2382136556b193e5",
       "source_id": "19955",
       "company": "한화",
       "title": "[한화오션(주)] [경영지원] 전략기획 경력사원 채용",
       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19955",
-      "posted_date": "2026-01-01T00:00:00",
-      "end_date": "2026-12-31T23:59:00"
-    },
-    {
-      "id": "job_f3b292e7aaeda0d4",
-      "source_id": "19954",
-      "company": "한화",
-      "title": "[한화오션(주)] [경영지원] 국내법무팀장 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19954",
-      "posted_date": "2026-01-01T00:00:00",
-      "end_date": "2026-12-31T23:59:00"
-    },
-    {
-      "id": "job_363ce8e1fca6f211",
-      "source_id": "19952",
-      "company": "한화",
-      "title": "[한화오션(주)] [경영지원] 법무(국제변호사) 경력사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19952",
       "posted_date": "2026-01-01T00:00:00",
       "end_date": "2026-12-31T23:59:00"
     }
