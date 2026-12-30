@@ -1,0 +1,295 @@
+{
+  "updated_at": "2026-12-30T15:05:49",
+  "count": 32,
+  "failures": [],
+  "jobs": [
+    {
+      "id": "job_8a554f20670a582b",
+      "source_id": "1002549",
+      "company": "LG",
+      "title": "[LG CNS] MS Active Directory 아키텍트 모집 (경력)",
+      "url": "https://careers.lg.com/apply/detail?id=1002549",
+      "posted_date": "2026-12-30T15:05:49",
+      "end_date": "2027-01-15T18:00:00"
+    },
+    {
+      "id": "job_44de4eb9f09d3a4d",
+      "source_id": "1002493",
+      "company": "LG",
+      "title": "[비즈테크아이] 경영관리실 기획,구매,재무 모집 (경력/신입)",
+      "url": "https://careers.lg.com/apply/detail?id=1002493",
+      "posted_date": "2026-12-30T15:05:49",
+      "end_date": "2026-12-31T18:00:00"
+    },
+    {
+      "id": "job_89aeddc4c7e54945",
+      "source_id": "30005897",
+      "company": "네이버",
+      "title": "[NAVER WEBTOON] [네이버웹툰] Marketing Content Design (체험형 인턴)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005897",
+      "posted_date": "2026-12-29T10:00:00",
+      "end_date": "2027-01-10T23:59:00"
+    },
+    {
+      "id": "job_36fd16ceefa5cde2",
+      "source_id": "30005891",
+      "company": "네이버",
+      "title": "[NAVER WEBTOON] [네이버웹툰] 소셜 콘텐츠 기획 및 제작 (체험형 인턴)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005891",
+      "posted_date": "2026-12-29T10:00:00",
+      "end_date": "2027-01-17T23:59:00"
+    },
+    {
+      "id": "job_163dc6f56550b762",
+      "source_id": "30005876",
+      "company": "네이버",
+      "title": "[NAVER WEBTOON] [네이버웹툰] 퍼포먼스 마케팅 크리에이티브 (체험형 인턴)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005876",
+      "posted_date": "2026-12-28T10:00:00",
+      "end_date": "2027-01-10T23:59:00"
+    },
+    {
+      "id": "job_ea39d15f44f155c7",
+      "source_id": "30005841",
+      "company": "네이버",
+      "title": "[NAVER CLOUD] 인프라 전략기획 및 PMO (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005841",
+      "posted_date": "2026-12-24T15:00:00",
+      "end_date": "2027-01-13T17:00:00"
+    },
+    {
+      "id": "job_5f350d9f9e552809",
+      "source_id": "30005887",
+      "company": "네이버",
+      "title": "[NAVER WEBTOON] [네이버웹툰] IP Branding & Marketing Design (체험형 인턴)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005887",
+      "posted_date": "2026-12-24T10:00:00",
+      "end_date": "2027-01-03T23:59:00"
+    },
+    {
+      "id": "job_ae49489fb0676983",
+      "source_id": "R262798",
+      "company": "SK",
+      "title": "[SK square] SK스퀘어 IR 경력직 모집 공고",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262798",
+      "posted_date": "2026-12-23T00:00:00",
+      "end_date": "2027-01-06T23:59:59"
+    },
+    {
+      "id": "job_b1aa9c0f12ce3158",
+      "source_id": "R262801",
+      "company": "SK",
+      "title": "[SK square] SK스퀘어 경영기획 경력직 모집 공고",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262801",
+      "posted_date": "2026-12-23T00:00:00",
+      "end_date": "2027-01-06T23:59:59"
+    },
+    {
+      "id": "job_70aa722f181441f2",
+      "source_id": "P-14623",
+      "company": "카카오",
+      "title": "카카오톡 선물하기 마케팅_어시스턴트",
+      "url": "https://careers.kakao.com/jobs/P-14623",
+      "posted_date": "2026-12-22T15:31:59",
+      "end_date": null
+    },
+    {
+      "id": "job_d75c2482742e94ae",
+      "source_id": "30005794",
+      "company": "네이버",
+      "title": "[NAVER] 헬스케어 기획/개발 전문가 집중 영입",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005794",
+      "posted_date": "2026-12-21T17:00:00",
+      "end_date": "2027-01-31T10:00:00"
+    },
+    {
+      "id": "job_9ca6ca292009c066",
+      "source_id": "30005853",
+      "company": "네이버",
+      "title": "[NAVER CLOUD] AI for Security 서비스 기획 · PM (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005853",
+      "posted_date": "2026-12-21T10:00:00",
+      "end_date": "2027-01-06T17:00:00"
+    },
+    {
+      "id": "job_07328d228c5eee00",
+      "source_id": "30005807",
+      "company": "네이버",
+      "title": "[NAVER CLOUD] AI Factory 플랫폼 보안 상품 기획 PM (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005807",
+      "posted_date": "2026-12-21T10:00:00",
+      "end_date": "2027-01-06T17:00:00"
+    },
+    {
+      "id": "job_a932dca13a931e24",
+      "source_id": "20307",
+      "company": "한화",
+      "title": "[한화투자증권] 연금기획팀 퇴직연금 RK 및 운영 경력 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20307",
+      "posted_date": "2026-12-21T08:00:00",
+      "end_date": "2027-01-04T15:00:00"
+    },
+    {
+      "id": "job_2025717df131e6f1",
+      "source_id": "2026-N2-438",
+      "company": "현대차",
+      "title": "[현대차] 사업장 보안 기획/운영 (울산공장)",
+      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=438",
+      "posted_date": "2026-12-21T00:00:00",
+      "end_date": "2027-03-22T23:59:59"
+    },
+    {
+      "id": "job_bab74741a7f1bbd6",
+      "source_id": "R262763",
+      "company": "SK",
+      "title": "[SK inc.(AX)] 반도체 영역 중심 제조 MIS(경영정보시스템)/SHE 영역 DT 프로젝트 전문가 영입",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262763",
+      "posted_date": "2026-12-18T00:00:00",
+      "end_date": "2027-01-28T23:59:59"
+    },
+    {
+      "id": "job_dcdfe777482ed4b6",
+      "source_id": "R262764",
+      "company": "SK",
+      "title": "[SK inc.(AX)] 반도체 영역 중심 제조 MIS(경영정보시스템)/ Legacy, AI Application 운영 전문가 영입",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262764",
+      "posted_date": "2026-12-18T00:00:00",
+      "end_date": "2027-01-28T23:59:59"
+    },
+    {
+      "id": "job_c3e57fec34c01520",
+      "source_id": "23722",
+      "company": "삼성",
+      "title": "[삼성물산 패션부문] 경력사원 채용(컨텐츠마케팅, 온라인AMD, 홀서비스)",
+      "url": "https://www.samsungcareers.com/hr/?no=23722",
+      "posted_date": "2026-12-18T00:00:00",
+      "end_date": "2027-01-04T23:59:59"
+    },
+    {
+      "id": "job_df88c1a6c6e463d7",
+      "source_id": "P-14606",
+      "company": "카카오",
+      "title": "커머스마케팅_어시스턴트",
+      "url": "https://careers.kakao.com/jobs/P-14606",
+      "posted_date": "2026-12-10T13:53:38",
+      "end_date": null
+    },
+    {
+      "id": "job_312f1dd5776e2da0",
+      "source_id": "30005786",
+      "company": "네이버",
+      "title": "[NAVER CLOUD] 네이버 클라우드 플랫폼(NCP) IaaS/AI Factory 상품 기획 (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005786",
+      "posted_date": "2026-12-10T10:00:00",
+      "end_date": "2026-12-30T17:00:00"
+    },
+    {
+      "id": "job_d6317013e0256b90",
+      "source_id": "R262045",
+      "company": "SK",
+      "title": "[SK signet] 영업관리/기획 담당",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262045",
+      "posted_date": "2026-12-10T00:00:00",
+      "end_date": "2027-01-29T23:59:59"
+    },
+    {
+      "id": "job_54df06ebccb8a89c",
+      "source_id": "R262653",
+      "company": "SK",
+      "title": "[SK inc.(AX)] Digital Twin Service 기획 및 Process 설계 전문가 영입",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262653",
+      "posted_date": "2026-12-07T00:00:00",
+      "end_date": "2027-01-28T23:59:59"
+    },
+    {
+      "id": "job_43df114972970f04",
+      "source_id": "30005745",
+      "company": "네이버",
+      "title": "[NAVER] N배송 주문/배송 플랫폼 기획 (리더급)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005745",
+      "posted_date": "2026-11-23T17:00:00",
+      "end_date": "2027-01-31T18:00:00"
+    },
+    {
+      "id": "job_9a25eb1a7bc8628a",
+      "source_id": "2026-N2-386",
+      "company": "현대차",
+      "title": "[현대차] [AVP] 모빌리티 플랫폼 UX 기획",
+      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=386",
+      "posted_date": "2026-10-16T00:00:00",
+      "end_date": "2027-01-31T23:59:59"
+    },
+    {
+      "id": "job_a5c93084677168f9",
+      "source_id": "19937",
+      "company": "한화",
+      "title": "[한화오션(주)] [경영지원] 인사노무 관리(공인노무사) 경력사원 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19937",
+      "posted_date": "2026-10-07T00:00:00",
+      "end_date": "2026-12-31T23:59:00"
+    },
+    {
+      "id": "job_4ebdb11d62775c39",
+      "source_id": "19936",
+      "company": "한화",
+      "title": "[한화오션(주)] [경영지원] 인사행정 지원 사무직 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19936",
+      "posted_date": "2026-10-07T00:00:00",
+      "end_date": "2026-12-31T23:59:00"
+    },
+    {
+      "id": "job_af45a902ef9668c3",
+      "source_id": "19935",
+      "company": "한화",
+      "title": "[한화오션(주)] [경영지원] 노사관리/운영 경력사원 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19935",
+      "posted_date": "2026-08-28T00:00:00",
+      "end_date": "2026-12-31T23:59:00"
+    },
+    {
+      "id": "job_17a7199343b629f8",
+      "source_id": "2026-N2-294",
+      "company": "현대차",
+      "title": "[현대차] [AVP] 모빌리티 서비스 UX 기획",
+      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=294",
+      "posted_date": "2026-07-29T00:00:00",
+      "end_date": "2027-01-31T23:59:59"
+    },
+    {
+      "id": "job_0dae32d1635f56a3",
+      "source_id": "19956",
+      "company": "한화",
+      "title": "[한화오션(주)] [경영지원] 정보보호 경력사원 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19956",
+      "posted_date": "2026-01-01T00:00:00",
+      "end_date": "2026-12-31T23:59:00"
+    },
+    {
+      "id": "job_2382136556b193e5",
+      "source_id": "19955",
+      "company": "한화",
+      "title": "[한화오션(주)] [경영지원] 전략기획 경력사원 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19955",
+      "posted_date": "2026-01-01T00:00:00",
+      "end_date": "2026-12-31T23:59:00"
+    },
+    {
+      "id": "job_f3b292e7aaeda0d4",
+      "source_id": "19954",
+      "company": "한화",
+      "title": "[한화오션(주)] [경영지원] 국내법무팀장 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19954",
+      "posted_date": "2026-01-01T00:00:00",
+      "end_date": "2026-12-31T23:59:00"
+    },
+    {
+      "id": "job_363ce8e1fca6f211",
+      "source_id": "19952",
+      "company": "한화",
+      "title": "[한화오션(주)] [경영지원] 법무(국제변호사) 경력사원 채용",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19952",
+      "posted_date": "2026-01-01T00:00:00",
+      "end_date": "2026-12-31T23:59:00"
+    }
+  ]
+}

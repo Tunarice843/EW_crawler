@@ -1,0 +1,25 @@
+{
+  "keywords": [
+    "홍보",
+    "기획",
+    "경영",
+    "IR",
+    "마케팅",
+    "market"
+  ],
+  "keyword_match": "any",
+  "case_sensitive": false,
+  "companies": {
+    "samsung": true,
+    "sk": true,
+    "lg": true,
+    "hyundai": true,
+    "kia": true,
+    "hanwha": true,
+    "naver": true,
+    "kakao": true
+  },
+  "max_pages": 5,
+  "delete_after_days": 3,
+  "output_path": "docs/data/jobs.json"
+}
