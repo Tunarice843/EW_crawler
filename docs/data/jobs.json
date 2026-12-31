@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-30T15:15:04",
-  "count": 23,
-  "failures": [],
+  "updated_at": "2026-12-31T13:26:33",
+  "count": 24,
+  "failures": [
+    {
+      "company": "한화",
+      "message": "채용 사이트에 접속하지 못했습니다"
+    },
+    {
+      "company": "카카오",
+      "message": "채용 사이트에 접속하지 못했습니다"
+    }
+  ],
   "jobs": [
     {
       "id": "job_8a554f20670a582b",
@@ -92,6 +101,15 @@
       "url": "https://careers.kakao.com/jobs/P-14623",
       "posted_date": "2026-12-22T15:31:59",
       "end_date": null
+    },
+    {
+      "id": "job_3e300f95ef735b0a",
+      "source_id": "R262794",
+      "company": "SK",
+      "title": "[EnSolve Co.,Ltd] [엔솔브] 태양광 발전사업 사업기획 및 운영관리(O&M) 경력 구성원 채용",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262794",
+      "posted_date": "2026-12-22T00:00:00",
+      "end_date": "2027-01-03T23:59:59"
     },
     {
       "id": "job_d75c2482742e94ae",
