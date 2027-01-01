@@ -1,16 +1,7 @@
 {
-  "updated_at": "2026-12-31T13:26:33",
+  "updated_at": "2027-01-01T13:42:49",
   "count": 24,
-  "failures": [
-    {
-      "company": "한화",
-      "message": "채용 사이트에 접속하지 못했습니다"
-    },
-    {
-      "company": "카카오",
-      "message": "채용 사이트에 접속하지 못했습니다"
-    }
-  ],
+  "failures": [],
   "jobs": [
     {
       "id": "job_8a554f20670a582b",
@@ -199,7 +190,7 @@
       "title": "[NAVER] N배송 주문/배송 플랫폼 기획 (리더급)",
       "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005745",
       "posted_date": "2026-11-23T17:00:00",
-      "end_date": "2027-01-31T18:00:00"
+      "end_date": "2027-03-31T18:00:00"
     },
     {
       "id": "job_9a25eb1a7bc8628a",
